@@ -1,0 +1,11 @@
+# Checkpoints are looked up relative to --ckpt_dir (your local `runs/` folder, uploaded to Drive).
+# Only the "best.pt" of each run is needed for Day 1. Missing files are skipped with a warning.
+models:
+  - {name: simclr_default_200ep,   kind: resnet1d, ckpt: simclr_r18_1d/best.pt}
+  - {name: simclr_strongaug_1000ep, kind: resnet1d, ckpt: simclr_r18_1d_strongaug/best.pt}
+  - {name: dino_1000ep,            kind: resnet1d, ckpt: dino_r18_1d/best.pt}
+  - {name: ijepa,                  kind: vit1d,    ckpt: jepa_vit1d/best.pt}
+  - {name: clip_signal_image,      kind: resnet1d, ckpt: clip_r18sig_vits_img/best.pt}
+  # controls: same architectures, random weights (seed 0)
+  - {name: random_init_resnet1d,   kind: resnet1d, ckpt: null}
+  - {name: random_init_vit1d,      kind: vit1d,    ckpt: null}

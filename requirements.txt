@@ -1,0 +1,11 @@
+torch>=2.1
+numpy
+pandas
+scipy
+scikit-learn
+wfdb
+pyyaml
+tqdm
+tabulate
+matplotlib        # imported by ECGFounder's net1d.py
+huggingface_hub   # ECGFounder weights
